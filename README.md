@@ -68,5 +68,5 @@ flutter run
 Feel free to reach out if you want to collaborate or just want to say hi!
 
 - **Email:** sahil.rajpura21@gmail.com
-- **Phone:** +91 9409028469
+- **Phone:** +91 9104961712
 - **GitHub:** [@sahilrajpura](https://github.com/sahilrajpura)
